@@ -32,7 +32,7 @@ dirs = "7.0.0"
 tray-icon = { version = "0.26.1", default-features = false }
 global-hotkey = "0.9.0"
 notify = "8.2"
-notify-debouncer-mini = "0.7.0"
+notify-debouncer-mini = "0.8.0"
 
 [workspace.lints.rust]
 unsafe_code = "deny"
